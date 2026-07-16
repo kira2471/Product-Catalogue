@@ -1,0 +1,122 @@
+[
+  {
+    "id": 1,
+    "name": "Samsung Galaxy S24",
+    "brand": "Samsung",
+    "category": "Electronics",
+    "price": 79999,
+    "rating": 4.8,
+    "stock": 15,
+    "image": "https://picsum.photos/300/200?random=1",
+    "featured": true,
+    "createdAt": "2025-01-15"
+  },
+  {
+    "id": 2,
+    "name": "Nike Running Shoes",
+    "brand": "Nike",
+    "category": "Sports",
+    "price": 4999,
+    "rating": 4.5,
+    "stock": 30,
+    "image": "https://picsum.photos/300/200?random=2",
+    "featured": false,
+    "createdAt": "2025-02-10"
+  },
+  {
+    "id": 3,
+    "name": "Wooden Study Table",
+    "brand": "HomeCraft",
+    "category": "Home",
+    "price": 8999,
+    "rating": 4.2,
+    "stock": 8,
+    "image": "https://picsum.photos/300/200?random=3",
+    "featured": true,
+    "createdAt": "2024-12-20"
+  },
+  {
+    "id": 4,
+    "name": "Apple MacBook Air M3",
+    "brand": "Apple",
+    "category": "Electronics",
+    "price": 124999,
+    "rating": 4.9,
+    "stock": 12,
+    "image": "https://picsum.photos/300/200?random=4",
+    "featured": true,
+    "createdAt": "2025-03-12"
+  },
+  {
+    "id": 5,
+    "name": "Levi's Denim Jacket",
+    "brand": "Levi's",
+    "category": "Fashion",
+    "price": 3999,
+    "rating": 4.4,
+    "stock": 18,
+    "image": "https://picsum.photos/300/200?random=5",
+    "featured": false,
+    "createdAt": "2025-01-28"
+  },
+  {
+    "id": 6,
+    "name": "JavaScript for Beginners",
+    "brand": "Tech Books",
+    "category": "Books",
+    "price": 699,
+    "rating": 4.7,
+    "stock": 50,
+    "image": "https://picsum.photos/300/200?random=6",
+    "featured": false,
+    "createdAt": "2024-11-01"
+  },
+  {
+    "id": 7,
+    "name": "Sony Wireless Headphones",
+    "brand": "Sony",
+    "category": "Electronics",
+    "price": 12999,
+    "rating": 4.6,
+    "stock": 22,
+    "image": "https://picsum.photos/300/200?random=7",
+    "featured": true,
+    "createdAt": "2025-04-05"
+  },
+  {
+    "id": 8,
+    "name": "Puma Sports T-Shirt",
+    "brand": "Puma",
+    "category": "Fashion",
+    "price": 1499,
+    "rating": 4.1,
+    "stock": 40,
+    "image": "https://picsum.photos/300/200?random=8",
+    "featured": false,
+    "createdAt": "2025-03-01"
+  },
+  {
+    "id": 9,
+    "name": "Office Chair",
+    "brand": "Urban Living",
+    "category": "Home",
+    "price": 6999,
+    "rating": 4.3,
+    "stock": 10,
+    "image": "https://picsum.photos/300/200?random=9",
+    "featured": false,
+    "createdAt": "2025-02-18"
+  },
+  {
+    "id": 10,
+    "name": "Cricket Bat",
+    "brand": "SG",
+    "category": "Sports",
+    "price": 2499,
+    "rating": 4.5,
+    "stock": 25,
+    "image": "https://picsum.photos/300/200?random=10",
+    "featured": true,
+    "createdAt": "2025-04-22"
+  }
+]
